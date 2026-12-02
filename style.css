@@ -305,7 +305,7 @@ body {
 /* Mobile Adjustments */
 @media (max-width: 600px) {
   .nav-content {
-    justify-content: center;
+    justify-content: auto;
   }
 
   .hero {
